@@ -1,5 +1,50 @@
 # 💫 About Me:
-👋 Hello there!<br>I’m Safalta Shrestha<br><br>💡 Curious learner | 💻 Tech enthusiast | 🚀 Building skills one project at a time<br>Currently focused on strengthening my foundation in Web Development and core programming concepts.<br><br>🌱 What I’m learning right now<br><br>Frontend Development<br><br>Backend basics (PHP)<br><br>🛠️ Tech Stack & Tools<br><br>Languages: PHP, Java, C, JS<br><br>Web: HTML, CSS, MySQL, WordPress<br><br>Tools: Git, GitHub, XAMPP, VS Code<br><br>📌 Projects & Practice<br><br>🏙️ City Information System<br><br>🏋️ Gym Management System<br><br>🛒 eCommerce Website (WordPress)<br><br>📊 Academic & logic-based programs<br><br>✨ Goals<br><br>Enhance problem-solving skills<br><br>Build real-world projects<br><br>Learn something new every day
+👋 Hi, I’m Safalta Shrestha — a curious tech learner who enjoys turning ideas into working projects.
+I’m currently building a strong foundation in Web Development while sharpening my programming and problem-solving skills.
+
+I believe in learning by doing and improving a little every day 🚀
+
+🌱 Currently Learning
+
+Frontend Development (HTML, CSS, JavaScript)
+
+Backend fundamentals with PHP & MySQL
+
+🧰 Skills & Tools
+
+Languages
+
+PHP, Java, C, JavaScript
+
+Web Technologies
+
+HTML, CSS, MySQL, WordPress
+
+Tools & Platforms
+
+Git, GitHub, XAMPP, VS Code, Apache
+
+📂 Projects
+
+🏙️ City Information System
+A system designed to manage and display city-related data efficiently.
+
+🏋️ Gym Management System
+Handles member records, plans, and basic gym operations.
+
+🛒 eCommerce Website (WordPress)
+A functional online store built using WordPress tools and plugins.
+
+📊 Academic & Logic-Based Programs
+Practice projects focused on core programming concepts.
+
+🎯 Goals
+
+Strengthen problem-solving and logical thinking
+
+Build practical, real-world applications
+
+Stay consistent and keep learning every day
 
 
 ## 🌐 Socials:
